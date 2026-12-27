@@ -1,0 +1,16 @@
+r-corrr
+r-data.table
+r-dplyr
+r-ggplot2
+r-htmltools
+r-janitor
+r-jsonlite
+r-naniar
+r-patchwork
+r-plotly
+r-readr
+r-readxl
+r-scales
+r-stringr
+r-tibble
+r-tidyverse
